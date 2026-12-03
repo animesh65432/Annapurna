@@ -6,7 +6,7 @@ import router from "./router"
 
 const app = express()
 app.use(cors({
-    origin: ["https://annapurna-ai.vercel.app", "http://localhost:3000"],
+    origin: ["https://annapurna-ai.vercel.app", "http://localhost:3000", "http://localhost:5173"],
     credentials: true
 }))
 app.use(express.json({ limit: "20mb" }))

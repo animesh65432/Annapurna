@@ -40,7 +40,7 @@ export const Detectdishes = async (req: Request, res: Response) => {
                     ],
                 },
             ],
-            model: "meta-llama/llama-4-scout-17b-16e-instruct",
+            model: "qwen/qwen3.8-27b",
             response_format: { type: "json_object" },
         });
 

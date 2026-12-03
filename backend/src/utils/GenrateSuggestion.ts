@@ -7,10 +7,8 @@ export const generateSuggestion = async (key: string, language: string): Promise
     try {
         const dishCheckResponse = await groq.chat.completions.create({
             messages: [{ role: "user", content: checkAlreadyDishPrompt }],
-            model: "openai/gpt-oss-120b",
+            model: "openai/gpt-oss-20b",
         });
-
-        console.log("Raw dish check response:", dishCheckResponse);
 
         const isDish = dishCheckResponse.choices[0]?.message?.content?.trim().toLowerCase();
 
@@ -19,10 +17,8 @@ export const generateSuggestion = async (key: string, language: string): Promise
         }
         const suggestionResponse = await groq.chat.completions.create({
             messages: [{ role: "user", content: suggestionPrompt }],
-            model: "llama-3.1-8b-instant",
+            model: "openai/gpt-oss-20b",
         });
-
-        console.log("Raw suggestion response:", suggestionResponse);
 
         const rawText = suggestionResponse.choices[0]?.message?.content ?? "";
 

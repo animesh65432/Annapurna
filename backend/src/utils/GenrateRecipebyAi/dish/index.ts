@@ -295,7 +295,7 @@ export async function AI_Model_generateContentFordish2(dish: string, Variant: st
   try {
     const groqResponse = await groq.chat.completions.create({
       messages: [{ role: "system", content: prompt }],
-      model: "openai/gpt-oss-20b",
+      model: "openai/gpt-oss-120b",
       response_format: { type: "json_object" }
     });
 
@@ -322,7 +322,7 @@ export async function AI_Model_generateContentFordish2(dish: string, Variant: st
         try {
           const groqResponse = await groq.chat.completions.create({
             messages: [{ role: "system", content: prompt }],
-            model: "llama-3.1-8b-instant"
+            model: "openai/gpt-oss-120b"
           });
 
           const groqText = groqResponse.choices?.[0]?.message?.content
@@ -345,7 +345,7 @@ export async function AI_Model_generateContentFordish3(dish: string, Variant: st
 
     const groqResponse = await groq.chat.completions.create({
       messages: [{ role: "system", content: prompt }],
-      model: "openai/gpt-oss-20b",
+      model: "openai/gpt-oss-120b",
       response_format: { type: "json_object" }
     });
 
@@ -372,7 +372,7 @@ export async function AI_Model_generateContentFordish3(dish: string, Variant: st
         try {
           const groqResponse = await groq.chat.completions.create({
             messages: [{ role: "system", content: prompt }],
-            model: "llama-3.1-8b-instant"
+            model: "openai/gpt-oss-120b"
           });
 
           const groqText = groqResponse.choices?.[0]?.message?.content
@@ -394,7 +394,7 @@ export async function AI_Model_generateContentFordish4(dish: string, Variant: st
 
     const groqResponse = await groq.chat.completions.create({
       messages: [{ role: "system", content: prompt }],
-      model: "openai/gpt-oss-20b",
+      model: "openai/gpt-oss-120b",
       response_format: { type: "json_object" }
     });
 
@@ -420,7 +420,7 @@ export async function AI_Model_generateContentFordish4(dish: string, Variant: st
         try {
           const groqResponse = await groq.chat.completions.create({
             messages: [{ role: "system", content: prompt }],
-            model: "llama-3.1-8b-instant"
+            model: "openai/gpt-oss-120b"
           });
 
           const groqText = groqResponse.choices?.[0]?.message?.content
@@ -447,7 +447,7 @@ export async function AI_Model_generateContentForDish(
   try {
     const groqResponse = await groq.chat.completions.create({
       messages: [{ role: "system", content: prompt }],
-      model: "openai/gpt-oss-20b",
+      model: "openai/gpt-oss-120b",
       response_format: { type: "json_object" }
     });
 
@@ -476,7 +476,7 @@ export async function AI_Model_generateContentForDish(
         try {
           const groqResponse = await groq.chat.completions.create({
             messages: [{ role: "system", content: prompt }],
-            model: "llama-3.1-8b-instant"
+            model: "openai/gpt-oss-120b"
           });
 
           const groqText = groqResponse.choices?.[0]?.message?.content;
